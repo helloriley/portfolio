@@ -10,7 +10,7 @@ const baseURL = import.meta.env.BASE_URL || "/portfolio";
 
 export function HeroPresentation() {
   return (
-    <header className="h-full w-screen place-items-center bg-white relative px-8 py-8 lg:mb-16">
+    <header className="h-full w-screen place-items-center bg-white relative px-8 py-8 lg:mb-16 overflow-hidden">
       <div id="home" className="container mx-auto grid items-center lg:grid-cols-2">
         <div className="text-center lg:text-left pt:20 lg:pt-32 mx-auto w-full md:w-8/12 lg:w-full">
           <div className="mb-4 inline-flex items-center">
@@ -43,12 +43,12 @@ export function HeroPresentation() {
           </div>
         </div>
       </div>      
-      <div className="">
-        <img src={baseURL + "/images/banner-home-6d-1200x1100.jpg"} alt="components" className="aspect-3/2 lg:absolute lg:-top-12 right-0 w-full lg:w-1/2 object-right" />
+      <div className="relative min-h-[300px] md:min-h-full">
+        <img src={baseURL + "/images/banner-home-6d-1200x1100.jpg"} alt="components" className="aspect-3/2 right-0 w-full lg:w-1/2 object-right" />
       </div>
     </header>
 
   );
 }
-
+{/* img className="aspect-3/2 lg:absolute lg:-top-12 right-0 w-full lg:w-1/2 object-right" */}
 export default HeroPresentation;
