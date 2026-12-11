@@ -44,7 +44,7 @@ export function HeroPresentation() {
         </div>
       </div>      
       <div className="items-center">
-        <img src={baseURL + "/images/banner-home-6d-1200x1100.jpg"} alt="components" className="lg:absolute lg:-top-12 right-0 w-full lg:w-1/2 xl:w-2/5 object-cover" />
+        <img src={baseURL + "/images/banner-home-6d-1200x1100.jpg"} alt="components" className="lg:absolute lg:-top-12 right-0 w-full lg:w-1/2 object-contain object-right xl:object-scale-down" />
       </div>
     </header>
 
