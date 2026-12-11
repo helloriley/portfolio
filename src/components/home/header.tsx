@@ -43,12 +43,13 @@ export function HeroPresentation() {
           </div>
         </div>
       </div>      
-      <div className="min-h-[300px] md:min-h-full overflow-hidden content-center">
-        <img src={baseURL + "/images/banner-home-6d-1200x1100.jpg"} alt="components" className="aspect-3/2 md:absolute right-0 w-full md:w-1/2 object-right" />
+      <div className="items-center">
+        <img src={baseURL + "/images/banner-home-6d-1200x1100.jpg"} alt="components" className="lg:absolute lg:-top-12 right-0 w-full lg:w-1/2 xl:w-2/5 object-cover" />
       </div>
     </header>
 
   );
 }
 {/* img className="aspect-3/2 lg:absolute lg:-top-12 right-0 w-full lg:w-1/2 object-right" */}
+{/* removing hover tansition: hover:scale-105 delay-150 duration-500 transition-transform */}
 export default HeroPresentation;
